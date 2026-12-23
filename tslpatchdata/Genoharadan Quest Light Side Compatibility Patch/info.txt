@@ -1,0 +1,14 @@
+Sleheyron: Compatibility Patch with DarthRevan101's "Genoharadan - Light Side" mod. Install DarthRevan101's mod first!
+
+1. [OPTIONAL] K1 Community Patch (K1CP)
+2. [OPTIONAL] Restored Content for K1CP
+3. [OPTIONAL] Brotehood of Shadow: Solomon's Revenge (BOSSR) 
+4. [If using BOSSR] BOSSR 1.1 Patch 
+5. [OPTIONAL] GenoHaradan Light Side
+6. [OPTIONAL] All Hands on Deck for the Leviathan Prison Break (AHOD)
+7. Sleheyron 3.5: Base Install
+8. Sleheyron 3.5: BOSSR Compatibility Patch [if using BOSSR]
+9. Sleheyron 3.5: K1CP Compatibility Patch [if using K1CP]
+10. Sleheyron 3.5: Genoharadan Light Side Compatibility Patch [if using Genoharadan Light Side]
+11. Sleheyron 3.5: All Hands on Deck Compatibility Patch [if using AHOD]
+12. [OPTIONAL] Any other Sleheyron sub mods (including hard mode)

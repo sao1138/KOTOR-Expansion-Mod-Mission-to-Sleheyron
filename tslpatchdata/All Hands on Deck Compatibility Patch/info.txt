@@ -1,0 +1,19 @@
+Compatibility Patch for DarthParametric's "[K1] All Hands on Deck for the Leviathan Prison Break"
+
+Recommended Installation Order:
+1. [OPTIONAL] K1 Community Patch (K1CP)
+2. [OPTIONAL] Restored Content for K1CP
+3. [OPTIONAL] Brotehood of Shadow: Solomon's Revenge (BOSSR) 
+4. [If using BOSSR] BOSSR 1.1 Patch 
+5. [OPTIONAL] GenoHaradan Light Side
+6. [OPTIONAL] All Hands on Deck for the Leviathan Prison Break (AHOD)
+7. Sleheyron 3.5: Base Install
+8. Sleheyron 3.5: BOSSR Compatibility Patch [if using BOSSR]
+9. Sleheyron 3.5: K1CP Compatibility Patch [if using K1CP]
+10. Sleheyron 3.5: Genoharadan Light Side Compatibility Patch [if using Genoharadan Light Side]
+11. Sleheyron 3.5: All Hands on Deck Compatibility Patch [if using AHOD]
+12. [OPTIONAL] Any other Sleheyron sub mods (including hard mode)
+
+What this patch does:
+- Updates the All Hands on Deck prison break scripts (k_plev_transfrm1, dp_lev40_spptyud, k_plev_runout, dp_lev40_ptylv1, dp_lev40_ptylv2, dp_lev40_ptydoor) inside modules\lev_m40aa.mod and Override so Vima Sunrider works seamlessly both when chosen as the prison break rescuer and when captured in the party cell alongside the rest of the crew.
+- Aligns Vima's post-rescue dialogue camera listener in lev40_bast400.dlg with All Hands on Deck's group scene staging.

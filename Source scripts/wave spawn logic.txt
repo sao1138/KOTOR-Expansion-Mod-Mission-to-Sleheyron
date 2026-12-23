@@ -1,0 +1,311 @@
+  if (nRandomUTC4 == 1)
+    {
+        if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_zerk", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_zerk", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_zerk", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_zerk", spawn4);
+            }
+        
+        }
+     else if (nRandomUTC4 == 2)
+    {
+         if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_boma", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_boma", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_boma", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_boma", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 3)
+    {
+         if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_grenades", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_grenades", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_grenades", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_grenades", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 4)
+    {
+         if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_replica", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_replica", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_replica", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_replica", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 5)
+    {
+         if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_zakkeg", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_zakkeg", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_zakkeg", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_zakkeg", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 6)
+    {
+          if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_priestess", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_priestess", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_priestess", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_priestess", spawn4);
+            }
+        
+        }
+     else if (nRandomUTC4 == 7)
+    {
+          if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_echani", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_echani", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_echani", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_echani", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 8)
+    {
+          if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_marauder", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_marauder", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_marauder", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_marauder", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 9)
+    {
+          if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_jugg", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_jugg", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_jugg", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_jugg", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 10)
+    {  
+        if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_bantha", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_bantha", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_bantha", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_bantha", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 11)
+    {
+          if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_rancor", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_rancor", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_rancor", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_rancor", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 12)
+    {
+          if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn1);
+            UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn1);
+            UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn1);
+
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn2);
+            UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn2);
+            UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn3);
+            UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn3);
+            UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn4);
+            UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn4);
+            UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_thermal", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 13)
+    {
+          if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_czprobe", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_czprobe", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_czprobe", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_czprobe", spawn4);
+            }
+        }
+     else if (nRandomUTC4 == 14)
+    {
+          if (nRandomLoc4 == 1)
+        {
+                UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_gg", spawn1);
+            
+            }
+        else if (nRandomLoc4 == 2)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_gg", spawn2);
+            
+            }
+         else if (nRandomLoc4 == 3)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_gg", spawn3);
+            }
+         else if (nRandomLoc4 == 4)
+        {
+              UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_gg", spawn4);
+            }
+        }
+       else if (nRandomUTC4 == 0) //Mando Ambusher
+    {
+        
+      DelayCommand(2.5, UT_CreateObject(OBJECT_TYPE_CREATURE, "ar_ambusher", arenacenter));
+        
+        }

@@ -1,0 +1,15 @@
+#MAXLAYOUT ASCII
+filedependancy Gra802.max
+beginlayout
+   roomcount 7
+      Gra802_01a 0.0 0.0 0.0
+      Gra802_01b 0.0 0.0 0.0
+      Gra802_01c 0.0 0.0 0.0
+      Gra802_01d 0.0 0.0 0.0
+      Gra802_01e 0.0 0.0 0.0
+      Gra802_01f 0.0 0.0 0.0
+      Gra802_01h 0.0 0.0 0.0
+   trackcount 0
+   obstaclecount 0
+   doorhookcount 0
+donelayout
