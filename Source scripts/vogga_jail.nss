@@ -1,6 +1,7 @@
 void main()
 {
-    object oPC = GetFirstPC();
+    SetPartyLeader(NPC_PLAYER);
+    object oPC = GetPartyMemberByIndex(0);
     object oSlem = GetObjectByTag("slemf_bogga");
 
     if (GetIsObjectValid(oPC) && GetIsObjectValid(oSlem))
