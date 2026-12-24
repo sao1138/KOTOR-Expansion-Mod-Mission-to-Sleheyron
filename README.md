@@ -26,7 +26,9 @@ We have also specifically tested mods in the following order:
 11. Mission to Sleheyron — Hard Mode (optional)
 12. Sleheyron Compatibility Patch: All Hands on Deck Compatibility Patch [if using AHOD]
 13. Any other Sleheyron sub mods, including those from the optional alternative texture pack
- 
+
+_Note:_ I was inspired by SithSpecter’s work, and, while he has not yet released his full mod, I will do everything I can to try to make this mod compatible with his.
+
 ### The Story
 The story for Mission to Sleheyron starts shortly after the player gets their main mission from the Jedi Council on Dantooine. There is a save file in this mod that will allow players to skip right to that moment with a pre-built character. Then you just need to fly to Sleheyron... But I also encourage players to use their own characters, too!
 
