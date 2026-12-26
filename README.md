@@ -47,7 +47,7 @@ Of all the people I need to thank, there are a few above all others:
 
 First and foremost, the absolute biggest thanks to SithSpecter: Not just for creating the Sleheyron Demo that this mod is built off of, but for granting permission to use that Demo. When the day comes your Sleheyron Restoration Mod is complete, I know that it will be the very best Sleheyron mod out there!
 
-I also want to thank FTD, who has been a great partner in resolving technical issues I've had with this mod. " Despite the fact he was totally new to modding, he not only is responsible for making this mod Mac-compatible, but also having made this mod EXTREMELY optimized! So many glitches have been fixed! And the mod runs better and is more lightweight than ever. Thank you, FTD! 
+I also want to thank FTD, who has been a great partner in resolving technical issues I've had with this mod. Despite the fact he was totally new to modding, he not only is responsible for making this mod Mac-compatible, but also having made this mod EXTREMELY optimized! So many glitches have been fixed! And the mod runs better and is more lightweight than ever. Thank you, FTD! 
 
 GlaspyLawson, who learned modding at the same time as me, and shared his knowledge; and for contributing a side quest to the mod, and also making Sleheyron look really, REALLY good! Glaspy kinda did a little bit of everything, and thank you for it Glaspy!
 
@@ -56,11 +56,11 @@ And then there is my good friend, The_Chaser_One. Chaser has been an extremely g
  
 #### Others to Thank
 
-A MASSIVE thank you to Mayor_Tomes, who rendered for this mod some truly FANTASTIC cutscenes for arriving/departing Sleheyron. They captured the 2003 aesthetic of KOTOR truly perfectly.
+A MASSIVE thank you to Mayor_Tomes, who rendered some truly FANTASTIC cutscenes for arriving/departing Sleheyron. They captured the 2003 aesthetic of KOTOR truly perfectly.
 
-Thor110, for helping me out with the basics of module design, as well as introduced me to some cut modules to use.
+Thor110, for helping me out with the basics of module design as well as introducing me to some cut modules to use.
 
-DarthParametric, for teaching me to retexture NPCs as well as two "larger creature" mods that became resources for Sleheyron (is there a single KOTOR mod out there that he hasn't been credited on?).
+DarthParametric, for teaching me to retexture NPCs, including two "larger creature" mods that became resources for Sleheyron (is there a single KOTOR mod out there that he hasn't been credited on?).
 
 SithHolocron, who early on helped teach me how to retexture modules.
 
