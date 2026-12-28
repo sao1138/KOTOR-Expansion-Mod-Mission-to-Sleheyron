@@ -1,0 +1,16 @@
+slef02_room0 3
+  slef02_room1
+  slef02_room2
+  slef02_room3
+slef02_room1 3
+  slef02_room0
+  slef02_room2
+  slef02_room3
+slef02_room2 3
+  slef02_room0
+  slef02_room1
+  slef02_room3
+slef02_room3 3
+  slef02_room0
+  slef02_room1
+  slef02_room2

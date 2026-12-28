@@ -1,0 +1,16 @@
+slem23_room0 3
+  slem23_room1
+  slem23_room2
+  slem23_room3
+slem23_room1 3
+  slem23_room3
+  slem23_room2
+  slem23_room0
+slem23_room2 3
+  slem23_room1
+  slem23_room0
+  slem23_room3
+slem23_room3 3
+  slem23_room1
+  slem23_room2
+  slem23_room0

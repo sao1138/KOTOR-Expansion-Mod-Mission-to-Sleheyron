@@ -1,0 +1,8 @@
+beginlayout
+   roomcount 2
+      M31aa_00a 0.0 0.0 0.0
+      M31aa_00l 0.0 0.0 0.0
+   trackcount 0
+   obstaclecount 0
+   doorhookcount 0
+donelayout

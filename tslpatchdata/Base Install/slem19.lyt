@@ -1,0 +1,15 @@
+#MAXLAYOUT ASCII
+filedependancy slem19.max
+beginlayout
+   roomcount 4
+      slem19_room0 -0.389092 -10.954660 -0.000000
+      slem19_room1 -0.389092 -19.992152 -0.000000
+      slem19_room2 0.075239 3.960923 -3.750752
+      slem19_sky 0.000000 0.000000 0.000000
+   trackcount 0
+   obstaclecount 0
+   doorhookcount 3
+      slem19_room0 slem19_dor00 0 0.035393 -10.415861 0.075000 0.000000 0.000000 0.000000 1.000000
+      slem19_room0 slem19_dor01 0 0.035393 -1.378369 0.075000 0.000000 0.000000 0.027412 0.999624
+      slem19_room1 slem19_dor02 0 0.035393 -19.453353 0.075000 0.000000 0.000000 0.027412 0.999624
+donelayout

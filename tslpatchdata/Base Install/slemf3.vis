@@ -1,0 +1,16 @@
+slemf3_room0 3
+  slemf3_sky
+  slemf3_room2
+  slemf3_room1
+slemf3_room1 3
+  slemf3_sky
+  slemf3_room2
+  slemf3_room0
+slemf3_room2 3
+  slemf3_sky
+  slemf3_room1
+  slemf3_room0
+slemf3_sky 3
+  slemf3_room1
+  slemf3_room2
+  slemf3_room0

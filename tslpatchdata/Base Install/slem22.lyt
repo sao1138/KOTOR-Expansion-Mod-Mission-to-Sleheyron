@@ -1,0 +1,14 @@
+#MAXLAYOUT ASCII
+filedependancy slem22.max
+beginlayout
+   roomcount 3
+      slem22_room0 -1.000000 -9.769231 0.000000
+      slem22_room1 -7.651197 -16.309107 0.000003
+      slem22_room2 -0.136661 8.506962 0.000019
+   trackcount 0
+   obstaclecount 0
+   doorhookcount 3
+      slem22_room0 slem22_dor00 0 -0.082825 1.560374 0.043234 0.000000 0.000000 0.027412 0.999624
+      slem22_room0 slem22_dor01 0 -4.964096 -16.083714 0.043233 0.000000 0.000000 0.041112 0.999155
+      slem22_room2 slem22_dor02 0 -0.080495 15.810354 0.043244 0.000000 0.000000 0.000000 1.000000
+donelayout

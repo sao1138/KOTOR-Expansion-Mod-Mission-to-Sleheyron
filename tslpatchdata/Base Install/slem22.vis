@@ -1,0 +1,9 @@
+slem22_room0 2
+  slem22_room1
+  slem22_room2
+slem22_room1 2
+  slem22_room0
+  slem22_room2
+slem22_room2 2
+  slem22_room0
+  slem22_room1

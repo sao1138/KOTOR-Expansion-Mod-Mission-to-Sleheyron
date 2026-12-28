@@ -1,0 +1,16 @@
+slem19_room0 3
+  slem19_room1
+  slem19_sky
+  slem19_room2
+slem19_room1 3
+  slem19_room0
+  slem19_sky
+  slem19_room2
+slem19_room2 3
+  slem19_room1
+  slem19_room0
+  slem19_sky
+slem19_sky 3
+  slem19_room1
+  slem19_room0
+  slem19_room2

@@ -1,0 +1,12 @@
+#MAXLAYOUT ASCII
+filedependancy sle1.max
+beginlayout
+   roomcount 2
+      slem01_room0 -0.242854 -5.575845 0.000000
+      slem01_room1 -0.036291 8.965543 -0.000140
+   trackcount 0
+   obstaclecount 0
+   doorhookcount 2
+      slem01_room0 slem01_dor00 0 0.017546 2.018956 0.043075 0.000000 0.000000 0.027412 0.999624
+      slem01_room1 slem01_dor01 0 0.019875 16.268936 0.043085 0.000000 0.000000 0.000000 1.000000
+donelayout

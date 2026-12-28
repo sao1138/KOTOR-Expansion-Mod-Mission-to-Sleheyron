@@ -1,0 +1,15 @@
+#MAXLAYOUT ASCII
+filedependancy slemf3.max
+beginlayout
+   roomcount 4
+      slemf3_room0 3.692308 7.269231 0.000000
+      slemf3_room1 -1.025789 -6.437560 -0.043229
+      slemf3_room2 9.169279 -5.163033 -0.000000
+      slemf3_sky 0.000000 0.000000 0.000000
+   trackcount 0
+   obstaclecount 0
+   doorhookcount 3
+      slemf3_room0 slemf3_dor00 0 9.122958 -3.750959 -0.000000 0.000000 0.000000 0.000000 1.000000
+      slemf3_room0 slemf3_dor01 0 -1.251181 -3.750459 0.000001 0.000000 0.000000 0.000000 1.000000
+      slemf3_room2 slemf3_dor02 0 9.122958 -6.600951 -0.000000 0.000000 0.000000 0.027412 0.999624
+donelayout
