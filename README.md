@@ -19,7 +19,7 @@ We have also specifically tested mods in the following order:
 4. BOSSR 1.1 Patch (if using BOSSR)
 5. Genoharadan - Light Side (optional — by DarthRevan101)
 6. All Hands on Deck mod (optional)
-7. Sleheyron 4.1.1 - Base Install (that's this mod!)
+7. Sleheyron 4.2 - Base Install (that's this mod!)
 8. Sleheyron Compatibility Patch — BOSSR Compatibility Patch (if BOSSR is installed)
 9. Sleheyron Compatibility Patch — K1CP Compatibility Patch (if K1CP is installed)
 10. Sleheyron Compatibility Patch — Genoharadan Quest Light Side Compatibility Patch (if Genoharadan - Light Side is installed)
