@@ -32,7 +32,7 @@ string CP_NPCToTag(int nNPC) {
 	case NPC_MISSION: return "Mission";
 	case NPC_T3_M4: return "T3M4";
 	case NPC_ZAALBAR: return "Zaalbar";
-	
+	case 9: return "p_vimasunrider";
 	}
 	return "";
 }
@@ -50,11 +50,21 @@ object CP_GetPartyMember(int nIndex) {
 	
 	// Loop to get first party member
 	object oPM1 = OBJECT_INVALID;
-	while( !GetIsObjectValid(oPM1) && i <= 8 ) {
+	while( !GetIsObjectValid(oPM1) && i <= 9 ) {
 		oPM1 = GetObjectByTag(CP_NPCToTag(i), 0);
 		if( !IsObjectPartyMember(oPM1) )
 			oPM1 = OBJECT_INVALID;
 		i++;
+	}
+	if( !GetIsObjectValid(oPM1) ) {
+		int k;
+		for( k = 0; k < 3; k++ ) {
+			object oCand = GetPartyMemberByIndex(k);
+			if( GetIsObjectValid(oCand) && oCand != oPC ) {
+				oPM1 = oCand;
+				break;
+			}
+		}
 	}
 	// Return 1st party member if that's what we're looking for
 	if( nIndex == 1 && GetIsObjectValid(oPM1) )
@@ -62,11 +72,21 @@ object CP_GetPartyMember(int nIndex) {
 
 	// Loop to get second party member
 	object oPM2 = OBJECT_INVALID;
-	while( !GetIsObjectValid(oPM2) && i <= 8 ) {
+	while( !GetIsObjectValid(oPM2) && i <= 9 ) {
 		oPM2 = GetObjectByTag(CP_NPCToTag(i), 0);
 		if( !IsObjectPartyMember(oPM2) )
 			oPM2 = OBJECT_INVALID;
 		i++;
+	}
+	if( !GetIsObjectValid(oPM2) ) {
+		int k;
+		for( k = 0; k < 3; k++ ) {
+			object oCand = GetPartyMemberByIndex(k);
+			if( GetIsObjectValid(oCand) && oCand != oPC && oCand != oPM1 ) {
+				oPM2 = oCand;
+				break;
+			}
+		}
 	}
 	// Return 2nd party member if that's what we're looking for
 	if( nIndex == 2 && GetIsObjectValid(oPM2) )
