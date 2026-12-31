@@ -8,5 +8,12 @@ void main()
         DestroyObject(oT3Trig);
     }
 
-    DelayCommand(1.0f, ApplyEffectToObject(DURATION_TYPE_INSTANT, EffectDeath(), oTarget));
+    NoClicksFor(1.5);
+
+    if (GetIsObjectValid(oTarget))
+    {
+        SetLocalBoolean(oTarget, 10, TRUE);
+        SetCommandable(FALSE, oTarget);
+        DelayCommand(1.0f, ApplyEffectToObject(DURATION_TYPE_INSTANT, EffectDeath(), oTarget));
+    }
 }
