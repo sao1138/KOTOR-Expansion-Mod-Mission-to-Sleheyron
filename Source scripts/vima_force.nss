@@ -14,7 +14,7 @@ void main()
    AssignCommand(oAttacker, ActionCastFakeSpellAtObject (9, oTarget, 0));
     
      //  AssignCommand(oAttacker, ActionPlayAnimation(ANIMATION_FIREFORGET_TAUNT, 1.0, 3.0));
-           AssignCommand(oTarget, ActionPlayAnimation(ANIMATION_FIREFORGET_CHOKE, 1.0, 7.0));
+           AssignCommand(oTarget, ActionPlayAnimation(ANIMATION_FIREFORGET_CHOKE, 1.0, 3.0));
     
         
     ;

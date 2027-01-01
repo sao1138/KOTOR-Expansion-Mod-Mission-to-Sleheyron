@@ -65,10 +65,15 @@ void PlayerStart(object oWP) {
 	
 	if (DP_IsVimaActive() && (DP_LEV40_AHOD_JAIL_BREAKER == 2 || GetJournalEntry("lev_captured") == 7))
 		{
-			CreateObject(OBJECT_TYPE_CREATURE, "levcap", GetLocation(oWP), FALSE);
+			location lVima = Location(Vector(137.14, 41.83, 3.00), 90.0);
+			location lCap = Location(Vector(137.14, 43.63, 3.00), 270.0);
+			CreateObject(OBJECT_TYPE_CREATURE, "levcap", lCap, FALSE);
+			AssignCommand(GetFirstPC(), ActionJumpToLocation(lVima));
 		}
-	
-	AssignCommand(GetFirstPC(), ActionJumpToObject(oWP, FALSE));
+	else
+		{
+			AssignCommand(GetFirstPC(), ActionJumpToObject(oWP, FALSE));
+		}
 }
 
 void main() {

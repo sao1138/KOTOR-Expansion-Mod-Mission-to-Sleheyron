@@ -42,6 +42,15 @@ void PlayerStart(object oWP)
     }
 }
 
+void PlayerStartLoc(location lDest)
+{
+    object oPC = GetFirstPC();
+    if (GetIsObjectValid(oPC))
+    {
+        AssignCommand(oPC, ActionJumpToLocation(lDest));
+    }
+}
+
 void main()
 {
     object oStartWP;
@@ -153,18 +162,21 @@ void main()
         // Use the journal entry check to determine if the player is Vima.
         if    ((nSlequestJournalEntry >= 70) && (nLevEscape == 2))
         {
-            // Get the location of the waypoint.
-            location lSpawnLocation = GetLocation(oStartWP);
+            location lVima = Location(Vector(137.14, 41.83, 3.00), 90.0);
+            location lCap = Location(Vector(137.14, 43.63, 3.00), 270.0);
             
-            // Create the NPC at the player's destination.
-            CreateObject(OBJECT_TYPE_CREATURE, sLevCapResref, lSpawnLocation, FALSE);
+            // Create the NPC facing Vima.
+            CreateObject(OBJECT_TYPE_CREATURE, sLevCapResref, lCap, FALSE);
+            
+            // Make Vima jump slightly further into the hallway for cleaner camera framing.
+            DelayCommand(0.2, PlayerStartLoc(lVima));
+            DelayCommand(0.2, SetGlobalFadeIn(0.0, 1.0));
         }
-        
-        
-        
-        
-        // Make the player jump to the waypoint.
-        DelayCommand(0.2, PlayerStart(oStartWP));
-        DelayCommand(0.2, SetGlobalFadeIn(0.0, 1.0));
+        else
+        {
+            // Make the player jump to the waypoint.
+            DelayCommand(0.2, PlayerStart(oStartWP));
+            DelayCommand(0.2, SetGlobalFadeIn(0.0, 1.0));
+        }
     }
 }
